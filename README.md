@@ -1,7 +1,4 @@
-### Websites I made:
-- [lucarusso.work](https://lucarusso.work/) (Personal site)
-- [PaintRoom](https://zwolfrost.github.io/Paint-Room/) *(wait two minutes in the main screen and refresh to connect)*
-- [JSMinesweeper](https://zwolfrost.github.io/JSMinesweeper/)
+[My website](https://lucarusso.work/)<br>
 
 You can support my work here:<br>
 [Paypal](https://paypal.me/zwolfrost)<br>
