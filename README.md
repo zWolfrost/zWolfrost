@@ -1,5 +1,5 @@
 ### Websites I made:
-- [lucarusso.work](https://lucarusso.work/) (ITALIAN)
+- [lucarusso.work](https://lucarusso.work/) (Personal site)
 - [PaintRoom](https://zwolfrost.github.io/Paint-Room/) *(wait two minutes in the main screen and refresh to connect)*
 - [JSMinesweeper](https://zwolfrost.github.io/JSMinesweeper/)
 
