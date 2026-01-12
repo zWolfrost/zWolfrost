@@ -1,4 +1,4 @@
-[My website](https://lucarusso.work/)<br>
+[My website](https://wolframite.cc)<br>
 
 You can support my work here:<br>
 [Paypal](https://paypal.me/zwolfrost)<br>
