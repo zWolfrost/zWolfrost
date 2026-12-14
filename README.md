@@ -1,6 +1,6 @@
 [My website](https://wolframite.cc)<br>
 
-**None** of my projects are vibe-coded and I'll keep it that way.
+**None** of my projects are "vibe-coded" and I'll keep it that way.
 
 You can support my work here:<br>
 [Paypal](https://paypal.me/zwolfrost)<br>
